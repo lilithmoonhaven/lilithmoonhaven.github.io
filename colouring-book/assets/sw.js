@@ -2,7 +2,7 @@
    Caches the app shell pieces that live alongside this file (images, icons,
    manifest) so repeat visits load fast. Everything is best-effort: if a
    cache step fails, the app still works straight from the network. */
-var CACHE = 'lilith-colouring-v7';
+var CACHE = 'lilith-colouring-v8';
 var FILES = [
   './manifest.json',
   './icon-192.png',
@@ -19,7 +19,9 @@ var FILES = [
   './lilith-page-10-with-her-cat.webp',
   './lilith-page-11-among-the-moonflowers.webp',
   './lilith-page-12-beneath-the-crescent-moon.webp',
-  './lilith-page-13-among-the-standing-stones.webp'
+  './lilith-page-13-among-the-standing-stones.webp',
+  './lilith-page-14-christmas-yule.webp',
+  './lilith-page-15-solstice-moon.webp'
 ];
 self.addEventListener('install', function (e) {
   e.waitUntil(
